@@ -1,0 +1,1292 @@
+{
+  "profil": {
+    "nama": "Rafie Waldan Valerie",
+    "foto": {
+      "src": "/profil/rafie.webp",
+      "alt": {
+        "id": "Rafie Waldan Valerie memakai jas almamater Universitas Diponegoro",
+        "en": "Rafie Waldan Valerie wearing the Universitas Diponegoro jacket"
+      },
+      "w": 655,
+      "h": 838
+    },
+    "pembuka": {
+      "id": "Saya membangun website, dan sistem di belakangnya",
+      "en": "I build websites, and the systems behind them"
+    },
+    "perkenalan": {
+      "id": "Rafie Waldan Valerie, mahasiswa Teknik Komputer Universitas Diponegoro",
+      "en": "Rafie Waldan Valerie, Computer Engineering student at Universitas Diponegoro"
+    },
+    "judulHalaman": {
+      "id": "Rafie Waldan Valerie, pengembang web dan sistem",
+      "en": "Rafie Waldan Valerie, web and systems developer"
+    },
+    "ringkasan": {
+      "id": "Mahasiswa Teknik Komputer Undip yang membangun website, backend, dan alat yang tersambung ke perangkat keras.",
+      "en": "Computer Engineering student at Universitas Diponegoro building websites, backends and tools that talk to hardware."
+    }
+  },
+  "kontak": {
+    "email": "kerjaanrafie@gmail.com",
+    "wa": "",
+    "linkedin": "https://www.linkedin.com/in/rafie-waldan-valerie/",
+    "instagram": "https://www.instagram.com/rafiewaldanv_",
+    "github": "https://github.com/Rafiewaldanv",
+    "ajakan": {
+      "id": "Mari bangun sesuatu",
+      "en": "Let’s build something"
+    },
+    "ajakanIsi": {
+      "id": "Punya lowongan, proyek, atau usaha yang butuh website? Kirim ceritanya lewat email.",
+      "en": "Have a role, a project, or a business that needs a website? Tell me about it by email."
+    }
+  },
+  "proyek": [
+    {
+      "video": "/karya/herakles-hd.mp4",
+      "situs": "",
+      "kode": "",
+      "ringkas": {
+        "id": "",
+        "en": ""
+      },
+      "masalah": {
+        "id": "Pemilik usaha kecil sering tahu mereka butuh website, tapi tidak tahu jenis yang mana. Mereka juga sulit membayangkan hasilnya sebelum membayar.",
+        "en": "Small business owners often know they need a website but not which kind. They also struggle to picture the result before paying."
+      },
+      "alur": [
+        {
+          "id": "Pilih dari masalah usaha",
+          "en": "Start from a business problem"
+        },
+        {
+          "id": "Coba template sampai selesai",
+          "en": "Try a template end to end"
+        },
+        {
+          "id": "Pesan WhatsApp terisi sendiri",
+          "en": "WhatsApp message fills itself in"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "25 template, 25 susunan",
+            "en": "25 templates, 25 layouts"
+          },
+          "isi": {
+            "id": "Setiap template punya layout, huruf, warna, dan gerak sendiri. Bengkel tidak terlihat seperti kafe.",
+            "en": "Each one has its own layout, typeface, color and motion. A workshop does not look like a café."
+          }
+        },
+        {
+          "judul": {
+            "id": "Contoh yang benar-benar jalan",
+            "en": "Samples that really work"
+          },
+          "isi": {
+            "id": "Pengunjung bisa memilih jam lapangan, mengisi tas belanja, atau memindahkan kartu servis di papan bengkel.",
+            "en": "Visitors can pick a court time, fill a shopping bag or move a service card across a workshop board."
+          }
+        },
+        {
+          "judul": {
+            "id": "Dijaga pemeriksaan otomatis",
+            "en": "Guarded by automatic checks"
+          },
+          "isi": {
+            "id": "Skrip memeriksa setiap template dan memotret galerinya setelah ada perubahan.",
+            "en": "Scripts test every template and retake the gallery shots after a change."
+          }
+        }
+      ],
+      "galeri": [
+        {
+          "src": "/template/vila-kabut-hd.webp",
+          "alt": {
+            "id": "Template landing page penginapan",
+            "en": "Guesthouse landing page template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/template/arsitek-indeks-hd.webp",
+          "alt": {
+            "id": "Template company profile kontraktor",
+            "en": "Contractor company profile template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/template/minum-busur-hd.webp",
+          "alt": {
+            "id": "Template landing page minuman",
+            "en": "Drinks landing page template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/template/bengkel-cek-hd.webp",
+          "alt": {
+            "id": "Template landing page bengkel",
+            "en": "Workshop landing page template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/template/toko-rak-hd.webp",
+          "alt": {
+            "id": "Template toko pakaian",
+            "en": "Clothing store template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/template/interior-lapis-hd.webp",
+          "alt": {
+            "id": "Template portofolio desainer interior",
+            "en": "Interior designer portfolio template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/template/dasbor-lapangan-hd.webp",
+          "alt": {
+            "id": "Template dashboard pengelola lapangan",
+            "en": "Court manager dashboard template"
+          },
+          "w": 2560,
+          "h": 1600
+        },
+        {
+          "src": "/karya/herakles-2-hd.webp",
+          "alt": {
+            "id": "Halaman produk Herakles",
+            "en": "Herakles product page"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      ],
+      "batas": {
+        "id": "Situsnya belum diterbitkan. Web transaksi dan dashboard masih contoh tampilan, belum tersambung ke database.",
+        "en": "The site is not published yet. The booking and dashboard templates are working samples without a database."
+      },
+      "fakta": [
+        {
+          "angka": "25",
+          "ket": {
+            "id": "template yang bisa dicoba",
+            "en": "templates you can try"
+          }
+        },
+        {
+          "angka": "5",
+          "ket": {
+            "id": "jenis website",
+            "en": "kinds of website"
+          }
+        },
+        {
+          "angka": "1",
+          "ket": {
+            "id": "orang yang membuatnya",
+            "en": "person who made it"
+          }
+        }
+      ],
+      "slug": "herakles",
+      "nama": "Herakles",
+      "jenis": "web",
+      "tempat": "sorotan",
+      "tampil": true,
+      "kalimat": {
+        "id": "Rumah untuk jasa pembuatan website, dengan 25 template yang bisa langsung dicoba",
+        "en": "A home for a web design service, with 25 templates you can try right away"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Astro, TypeScript, CSS",
+      "sampul": {
+        "src": "/karya/herakles-1-hd.webp",
+        "alt": {
+          "id": "Beranda Herakles berwarna kuning dengan contoh website",
+          "en": "Yellow Herakles home page with sample websites"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Tampilan asli. Nama usaha di dalam template adalah contoh.",
+        "en": "Real screens. Business names inside the templates are samples."
+      }
+    },
+    {
+      "video": "",
+      "situs": "https://chapy-money.vercel.app",
+      "kode": "https://github.com/Rafiewaldanv/Chapy-Money",
+      "ringkas": {
+        "id": "",
+        "en": ""
+      },
+      "masalah": {
+        "id": "Catatan uang biasanya berhenti di daftar pengeluaran. Saya ingin langsung tahu apakah hari ini masih boleh jajan.",
+        "en": "Money trackers usually stop at a list of expenses. I wanted to know right away whether I can still treat myself today."
+      },
+      "alur": [
+        {
+          "id": "Catat transaksi",
+          "en": "Record a transaction"
+        },
+        {
+          "id": "Sisa uang terhitung",
+          "en": "The balance updates"
+        },
+        {
+          "id": "Anggaran memberi peringatan",
+          "en": "Budgets raise a warning"
+        },
+        {
+          "id": "Laporan bulanan terisi sendiri",
+          "en": "The monthly report fills itself in"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "Jatah aman per hari",
+            "en": "A safe amount per day"
+          },
+          "isi": {
+            "id": "Sisa uang dibagi dengan sisa hari di bulan itu, jadi keputusannya cukup satu angka.",
+            "en": "What is left is divided by the days remaining, so the decision comes down to one number."
+          }
+        },
+        {
+          "judul": {
+            "id": "Anggaran yang mengingatkan",
+            "en": "Budgets that speak up"
+          },
+          "isi": {
+            "id": "Batas per kategori berubah kuning di 80 persen dan merah saat terlewati.",
+            "en": "Category limits turn yellow at 80 percent and red once they are passed."
+          }
+        },
+        {
+          "judul": {
+            "id": "Data milik penggunanya",
+            "en": "Your data stays yours"
+          },
+          "isi": {
+            "id": "Setiap permintaan diperiksa di server dan disaring per pengguna. Catatannya bisa diekspor ke CSV.",
+            "en": "Every request is checked on the server and filtered per user. Records can be exported to CSV."
+          }
+        }
+      ],
+      "galeri": [
+        {
+          "src": "/karya/chapy-money-3-hd.webp",
+          "alt": {
+            "id": "Laporan arus kas enam bulan",
+            "en": "Six month cash flow report"
+          },
+          "w": 2880,
+          "h": 1800
+        },
+        {
+          "src": "/karya/chapy-money-2-hd.webp",
+          "alt": {
+            "id": "Daftar transaksi Chapy Money",
+            "en": "Chapy Money transaction list"
+          },
+          "w": 2880,
+          "h": 1800
+        },
+        {
+          "src": "/karya/chapy-money-hp-hd.webp",
+          "alt": {
+            "id": "Chapy Money di layar HP",
+            "en": "Chapy Money on a phone"
+          },
+          "w": 1170,
+          "h": 2532
+        }
+      ],
+      "batas": {
+        "id": "Bisa dipasang di HP, tetapi belum jalan tanpa internet. Angka di gambar ini data contoh.",
+        "en": "You can install it on a phone, but it does not work offline yet. The figures shown are sample data."
+      },
+      "fakta": [],
+      "slug": "chapy-money",
+      "nama": "Chapy Money",
+      "jenis": "web",
+      "tempat": "utama",
+      "tampil": true,
+      "kalimat": {
+        "id": "Tahu sisa uang bulan ini, dan berapa yang aman dipakai hari ini",
+        "en": "Know what is left this month, and what is safe to spend today"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Next.js, Turso, Drizzle, Better Auth",
+      "sampul": {
+        "src": "/karya/chapy-money-1-hd.webp",
+        "alt": {
+          "id": "Ringkasan Chapy Money dengan sisa uang bulan ini",
+          "en": "Chapy Money overview showing what is left this month"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Tampilan asli dengan data contoh",
+        "en": "Real screens with sample data"
+      }
+    },
+    {
+      "video": "",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/pdp-guard",
+      "ringkas": {
+        "id": "",
+        "en": ""
+      },
+      "masalah": {
+        "id": "Aplikasi yang memakai AI sering ikut mengirim NIK, nomor HP, atau kunci rahasia. Setelah terkirim, data itu tidak bisa ditarik.",
+        "en": "Apps that use AI often send ID numbers, phone numbers or secret keys along with the text. Once sent, that data cannot be taken back."
+      },
+      "alur": [
+        {
+          "id": "Aplikasi mengirim permintaan",
+          "en": "App sends a request"
+        },
+        {
+          "id": "PDP-Guard mencari data pribadi",
+          "en": "PDP-Guard looks for personal data"
+        },
+        {
+          "id": "Data disamarkan atau ditolak",
+          "en": "Data is masked or refused"
+        },
+        {
+          "id": "AI menjawab, catatan disimpan",
+          "en": "AI replies, a record is kept"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "Cukup ganti satu alamat",
+            "en": "Change one address"
+          },
+          "isi": {
+            "id": "Aplikasi mengarah ke PDP-Guard, bukan langsung ke penyedia AI. Kode lainnya tetap.",
+            "en": "The app points to PDP-Guard instead of the AI provider. The rest of the code stays."
+          }
+        },
+        {
+          "judul": {
+            "id": "Tetap jalan saat jawaban mengalir",
+            "en": "Works on streamed replies"
+          },
+          "isi": {
+            "id": "Penyamaran bekerja di potongan jawaban yang datang sedikit demi sedikit.",
+            "en": "Masking runs on answers that arrive piece by piece."
+          }
+        },
+        {
+          "judul": {
+            "id": "Catatan yang bisa diperiksa",
+            "en": "Records you can check"
+          },
+          "isi": {
+            "id": "Setiap catatan terikat ke catatan sebelumnya, tanpa menyimpan isi percakapan.",
+            "en": "Each record is chained to the one before it, without storing the conversation."
+          }
+        }
+      ],
+      "galeri": [
+        {
+          "src": "/karya/pdp-guard-2-hd.webp",
+          "alt": {
+            "id": "Halaman jejak audit PDP-Guard",
+            "en": "PDP-Guard audit trail page"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      ],
+      "batas": {
+        "id": "Alat ini membantu kepatuhan, bukan jaminan bebas denda. Tampilan di sini memakai data contoh.",
+        "en": "It supports compliance and does not guarantee it. The screens here use sample data."
+      },
+      "fakta": [],
+      "slug": "pdp-guard",
+      "nama": "PDP-Guard",
+      "jenis": "sistem",
+      "tempat": "utama",
+      "tampil": true,
+      "kalimat": {
+        "id": "Menutup data pribadi sebelum sampai ke layanan AI",
+        "en": "Covers personal data before it reaches an AI service"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Python, FastAPI, PostgreSQL, Redis",
+      "sampul": {
+        "src": "/karya/pdp-guard-1-hd.webp",
+        "alt": {
+          "id": "Ringkasan PDP-Guard dengan alur permintaan ke AI",
+          "en": "PDP-Guard overview showing the flow of requests to AI"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Tampilan asli dengan data contoh",
+        "en": "Real screens with sample data"
+      }
+    },
+    {
+      "video": "",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/engcoach",
+      "ringkas": {
+        "id": "",
+        "en": ""
+      },
+      "masalah": {
+        "id": "Banyak aplikasi melatih satu keterampilan saja. Pelajar juga jarang tahu kenapa jawabannya salah.",
+        "en": "Many apps train a single skill. Learners also rarely find out why an answer was wrong."
+      },
+      "alur": [
+        {
+          "id": "Tes penempatan",
+          "en": "Placement test"
+        },
+        {
+          "id": "Rencana belajar",
+          "en": "Study plan"
+        },
+        {
+          "id": "Latihan harian",
+          "en": "Daily practice"
+        },
+        {
+          "id": "Penilaian dan penjelasan",
+          "en": "Scores and explanations"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "Satu topik, tiga keterampilan",
+            "en": "One topic, three skills"
+          },
+          "isi": {
+            "id": "Dengar percakapan pendek, bicarakan, lalu tuliskan kesimpulannya.",
+            "en": "Listen to a short conversation, talk about it, then write your conclusion."
+          }
+        },
+        {
+          "judul": {
+            "id": "Penjelasan bahasa Indonesia",
+            "en": "Feedback in Indonesian"
+          },
+          "isi": {
+            "id": "Esai dan latihan bicara dinilai, lalu kesalahannya dijelaskan dengan bahasa yang akrab.",
+            "en": "Essays and speaking are scored, then mistakes are explained in the learner’s own language."
+          }
+        },
+        {
+          "judul": {
+            "id": "Ringan sejak awal",
+            "en": "Light from the start"
+          },
+          "isi": {
+            "id": "Satu aplikasi Go menyajikan halaman dan API, tanpa kerangka frontend yang berat.",
+            "en": "One Go application serves pages and API, without a heavy frontend framework."
+          }
+        }
+      ],
+      "galeri": [
+        {
+          "src": "/karya/engcoach-2-hd.webp",
+          "alt": {
+            "id": "Halaman ujian EngCoach",
+            "en": "EngCoach exam page"
+          },
+          "w": 2880,
+          "h": 1800
+        },
+        {
+          "src": "/karya/engcoach-3-hd.webp",
+          "alt": {
+            "id": "Daftar soal menulis EngCoach",
+            "en": "EngCoach writing tasks"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      ],
+      "batas": {
+        "id": "Skornya perkiraan dari AI, bukan nilai resmi IELTS atau TOEFL. Belum ada alamat umum untuk mencobanya.",
+        "en": "Scores are AI estimates, not official IELTS or TOEFL results. There is no public address to try it yet."
+      },
+      "fakta": [],
+      "slug": "engcoach",
+      "nama": "EngCoach",
+      "jenis": "ai",
+      "tempat": "utama",
+      "tampil": true,
+      "kalimat": {
+        "id": "Melatih bahasa Inggris lewat menulis, mendengar, dan berbicara",
+        "en": "English practice through writing, listening and speaking"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Go, Echo, PostgreSQL, Groq",
+      "sampul": {
+        "src": "/karya/engcoach-1-hd.webp",
+        "alt": {
+          "id": "Beranda EngCoach dengan latihan hari ini",
+          "en": "EngCoach home with today’s practice"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Tampilan asli dalam mode gelap, memakai akun contoh",
+        "en": "Real screens in dark mode, using a sample account"
+      }
+    },
+    {
+      "video": "",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/liaoya-mandarin-app",
+      "ringkas": {
+        "id": "",
+        "en": ""
+      },
+      "masalah": {
+        "id": "Nada menentukan arti dalam bahasa Mandarin, tetapi pemula sulit mendengar kesalahannya sendiri.",
+        "en": "Tone changes meaning in Mandarin, but beginners struggle to hear their own mistakes."
+      },
+      "alur": [
+        {
+          "id": "Dengar contoh",
+          "en": "Listen to a sample"
+        },
+        {
+          "id": "Tirukan dan rekam",
+          "en": "Repeat and record"
+        },
+        {
+          "id": "Bandingkan garis nada",
+          "en": "Compare the tone lines"
+        },
+        {
+          "id": "Pakai dalam obrolan",
+          "en": "Use it in a chat"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "Nada yang bisa dilihat",
+            "en": "Tones you can see"
+          },
+          "isi": {
+            "id": "Nada suaramu digambar di atas nada yang benar, jadi bedanya terlihat.",
+            "en": "Your tone is drawn on top of the correct one, so the difference is visible."
+          }
+        },
+        {
+          "judul": {
+            "id": "Kamus di dalam aplikasi",
+            "en": "A dictionary inside"
+          },
+          "isi": {
+            "id": "Ada 121.494 entri yang bisa dicari dengan hanzi, pinyin, atau arti.",
+            "en": "121,494 entries, searchable by hanzi, pinyin or meaning."
+          }
+        },
+        {
+          "judul": {
+            "id": "Tidak asal menyalahkan",
+            "en": "Careful with blame"
+          },
+          "isi": {
+            "id": "Suara yang tidak jelas disebut belum terbaca, bukan salah.",
+            "en": "Unclear speech is called not yet readable, never wrong."
+          }
+        }
+      ],
+      "galeri": [
+        {
+          "src": "/karya/liaoya-2-hd.webp",
+          "alt": {
+            "id": "Latihan mengobrol di Liaoya",
+            "en": "Conversation practice in Liaoya"
+          },
+          "w": 2880,
+          "h": 1800
+        },
+        {
+          "src": "/foto/hanzi.webp",
+          "alt": {
+            "id": "Papan nama hanzi yang menyala di malam hari",
+            "en": "Glowing hanzi signs at night"
+          },
+          "w": 1600,
+          "h": 1000
+        }
+      ],
+      "batas": {
+        "id": "Materi pelajarannya masih draf dan belum ditinjau penutur asli.",
+        "en": "The lessons are still drafts and have not been reviewed by a native speaker."
+      },
+      "fakta": [],
+      "slug": "liaoya",
+      "nama": "Liaoya",
+      "jenis": "ai",
+      "tempat": "utama",
+      "tampil": true,
+      "kalimat": {
+        "id": "Belajar mengobrol dalam bahasa Mandarin, sedikit setiap hari",
+        "en": "Learn to hold a conversation in Mandarin, a little every day"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "TypeScript, Next.js, PWA",
+      "sampul": {
+        "src": "/karya/liaoya-1-hd.webp",
+        "alt": {
+          "id": "Halaman latihan Liaoya",
+          "en": "Liaoya practice page"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Tampilan asli aplikasi",
+        "en": "Real app screens"
+      }
+    },
+    {
+      "video": "/karya/trading-saham-us-hd.mp4",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/Trading_saham_us",
+      "ringkas": {
+        "id": "",
+        "en": ""
+      },
+      "masalah": {
+        "id": "Pasar bergerak saat orang tidur. Memantau tujuh grafik sepanjang hari tidak masuk akal, tetapi sinyal palsu juga berbahaya.",
+        "en": "Markets move while people sleep. Watching seven charts all day makes no sense, and false signals are dangerous."
+      },
+      "alur": [
+        {
+          "id": "Harga masuk lewat WebSocket",
+          "en": "Prices arrive over WebSocket"
+        },
+        {
+          "id": "Rust menilai pola",
+          "en": "Rust scores the pattern"
+        },
+        {
+          "id": "Python memeriksa tanda tangan",
+          "en": "Python checks the signature"
+        },
+        {
+          "id": "Telegram mengirim kabar",
+          "en": "Telegram delivers the alert"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "Mesin yang tidak mudah putus",
+            "en": "An engine that stays connected"
+          },
+          "isi": {
+            "id": "Koneksi diperiksa setiap 30 detik. Data yang terlewat diambil ulang saat tersambung lagi.",
+            "en": "The connection is checked every 30 seconds. Missed data is fetched again after a reconnect."
+          }
+        },
+        {
+          "judul": {
+            "id": "Sinyal yang tidak bisa dipalsukan",
+            "en": "Signals nobody can fake"
+          },
+          "isi": {
+            "id": "Setiap sinyal ditandatangani HMAC dan ditolak bila dikirim ulang.",
+            "en": "Every signal is HMAC-signed and rejected if replayed."
+          }
+        },
+        {
+          "judul": {
+            "id": "Manusia yang memutuskan",
+            "en": "People decide"
+          },
+          "isi": {
+            "id": "Sistem hanya memberi kabar. Tidak ada pembelian otomatis.",
+            "en": "The system only sends alerts. It never buys anything."
+          }
+        }
+      ],
+      "galeri": [],
+      "batas": {
+        "id": "Kabarnya dibaca di Telegram, jadi grafik di halaman ini hanya ilustrasi. Sinyalnya bukan nasihat keuangan.",
+        "en": "Alerts are read in Telegram, so the chart on this page is only an illustration. Its signals are not financial advice."
+      },
+      "fakta": [],
+      "slug": "trading-saham-us",
+      "nama": "Trading Saham US",
+      "jenis": "sistem",
+      "tempat": "utama",
+      "tampil": true,
+      "kalimat": {
+        "id": "Memantau tujuh aset secara langsung dan mengirim sinyal ke Telegram",
+        "en": "Watches seven assets live and sends signals to Telegram"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Rust, Tokio, Python, FastAPI",
+      "sampul": {
+        "src": "/karya/trading-saham-us-hd.webp",
+        "alt": {
+          "id": "Ilustrasi grafik harga dengan tujuh aset yang dipantau",
+          "en": "Illustration of a price chart with the seven watched assets"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Ilustrasi buatan sendiri, bukan tampilan atau harga sungguhan",
+        "en": "My own illustration, not a real screen or real prices"
+      }
+    },
+    {
+      "video": "/karya/ledy-motor-scanner-hd.mp4",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/ledy-motor-scanner",
+      "ringkas": {
+        "id": "ESP32 membaca data mesin motor, lalu aplikasi menyusun urutan pengecekan. Tetap jalan tanpa internet.",
+        "en": "An ESP32 reads engine data, then the app puts the checks in order. It keeps working offline."
+      },
+      "masalah": {
+        "id": "Motor injeksi menyimpan data kerusakannya di komputer mesin. Bengkel kecil butuh cara membacanya dan langkah yang jelas setelahnya.",
+        "en": "Fuel-injected motorcycles keep fault data in the engine computer. Small workshops need a way to read it and clear steps to follow."
+      },
+      "alur": [
+        {
+          "id": "ESP32 membaca soket motor",
+          "en": "ESP32 reads the port"
+        },
+        {
+          "id": "Perangkat menghitung batas normal",
+          "en": "Device computes normal ranges"
+        },
+        {
+          "id": "AI menyusun urutan pengecekan",
+          "en": "AI orders the checks"
+        },
+        {
+          "id": "Kasus selesai masuk jurnal",
+          "en": "Solved cases go to a journal"
+        }
+      ],
+      "bangun": [
+        {
+          "judul": {
+            "id": "Mesin dibaca langsung",
+            "en": "The engine, read live"
+          },
+          "isi": {
+            "id": "Data sensor dikirim lewat Bluetooth, Wi‑Fi, atau kabel USB. Ada simulator, jadi aplikasinya bisa dicoba tanpa motor.",
+            "en": "Sensor data travels over Bluetooth, Wi‑Fi or USB. A simulator lets you try the app without a motorcycle."
+          }
+        },
+        {
+          "judul": {
+            "id": "AI menyarankan, hitungan memutuskan",
+            "en": "AI suggests, arithmetic decides"
+          },
+          "isi": {
+            "id": "Konversi sensor dihitung di perangkat dan tetap jalan tanpa internet. AI dilarang mengarang angka pabrikan.",
+            "en": "Sensor conversion runs on the device and works offline. The AI may not invent factory figures."
+          }
+        },
+        {
+          "judul": {
+            "id": "Bengkel punya ingatan",
+            "en": "A workshop that remembers"
+          },
+          "isi": {
+            "id": "Kasus selesai dicatat dengan penyebab aslinya. Nama dan plat nomor pelanggan tidak dikirim ke AI.",
+            "en": "Solved cases are saved with their real cause. Customer names and plates are never sent to the AI."
+          }
+        }
+      ],
+      "galeri": [
+        {
+          "src": "/karya/ledy-motor-scanner-hp-hd.webp",
+          "alt": {
+            "id": "Ledy Motor Scanner di layar HP",
+            "en": "Ledy Motor Scanner on a phone"
+          },
+          "w": 1170,
+          "h": 2160
+        }
+      ],
+      "batas": {
+        "id": "Belum ada demo umum. Angka di rekaman ini berasal dari simulator, bukan motor sungguhan.",
+        "en": "There is no public demo. Figures in this recording come from the simulator, not a real motorcycle."
+      },
+      "fakta": [],
+      "slug": "ledy-motor-scanner",
+      "nama": "Ledy Motor Scanner",
+      "jenis": "sistem",
+      "tempat": "lainnya",
+      "tampil": true,
+      "kalimat": {
+        "id": "Membaca mesin motor injeksi, lalu menyusun urutan pengecekan untuk mekanik",
+        "en": "Reads a fuel-injected motorcycle engine, then gives the mechanic an order of checks"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "TypeScript, ESP32, PostgreSQL, Docker, Gemini",
+      "sampul": {
+        "src": "/karya/ledy-motor-scanner-hd.webp",
+        "alt": {
+          "id": "Layar pemeriksaan motor dengan rpm dan data sensor",
+          "en": "Engine check screen with rpm and sensor data"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Rekaman asli dengan angka simulator",
+        "en": "Real recording with simulator readings"
+      }
+    },
+    {
+      "video": "",
+      "situs": "https://ledy-motor.vercel.app",
+      "kode": "https://github.com/Rafiewaldanv/ledy-motor",
+      "ringkas": {
+        "id": "Pelanggan melihat layanan, lokasi, dan langsung bertanya lewat WhatsApp.",
+        "en": "Customers see services and location, then ask directly on WhatsApp."
+      },
+      "masalah": {
+        "id": "",
+        "en": ""
+      },
+      "alur": [],
+      "bangun": [],
+      "galeri": [],
+      "batas": {
+        "id": "",
+        "en": ""
+      },
+      "fakta": [],
+      "slug": "ledy-motor",
+      "nama": "Ledy Motor",
+      "jenis": "web",
+      "tempat": "lainnya",
+      "tampil": true,
+      "kalimat": {
+        "id": "Situs bengkel di Pagaralam",
+        "en": "Website for a workshop in Pagaralam"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "React, GSAP",
+      "sampul": {
+        "src": "/karya/ledy-motor-hd.webp",
+        "alt": {
+          "id": "Gambar Ledy Motor",
+          "en": "Ledy Motor image"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Tampilan asli situsnya",
+        "en": "The real website"
+      }
+    },
+    {
+      "video": "",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/rust-log-redactor",
+      "ringkas": {
+        "id": "Membersihkan email, token, dan data rahasia lain dari log. 400.000 baris selesai dalam 214 milidetik.",
+        "en": "Cleans emails, tokens and other secrets out of logs. It handles 400,000 lines in 214 milliseconds."
+      },
+      "masalah": {
+        "id": "",
+        "en": ""
+      },
+      "alur": [],
+      "bangun": [],
+      "galeri": [],
+      "batas": {
+        "id": "",
+        "en": ""
+      },
+      "fakta": [],
+      "slug": "rust-log-redactor",
+      "nama": "Rust Log Redactor",
+      "jenis": "sistem",
+      "tempat": "lainnya",
+      "tampil": true,
+      "kalimat": {
+        "id": "Menyamarkan data rahasia di log server",
+        "en": "Masks secrets in server logs"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Rust, Rayon",
+      "sampul": {
+        "src": "/karya/rust-log-redactor-hd.webp",
+        "alt": {
+          "id": "Gambar Rust Log Redactor",
+          "en": "Rust Log Redactor image"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Ilustrasi cara kerja, bukan tampilan aplikasi",
+        "en": "Illustration of how it works, not an app screen"
+      }
+    },
+    {
+      "video": "",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/rust-api-gateway",
+      "ringkas": {
+        "id": "Memeriksa setiap permintaan dan menahan yang datang terlalu cepat sebelum sampai ke layanan di belakangnya.",
+        "en": "Checks every request and holds back the ones that come too fast, before they reach the service behind it."
+      },
+      "masalah": {
+        "id": "",
+        "en": ""
+      },
+      "alur": [],
+      "bangun": [],
+      "galeri": [],
+      "batas": {
+        "id": "",
+        "en": ""
+      },
+      "fakta": [],
+      "slug": "rust-api-gateway",
+      "nama": "Rust API Gateway",
+      "jenis": "sistem",
+      "tempat": "lainnya",
+      "tampil": true,
+      "kalimat": {
+        "id": "Penjaga pintu untuk layanan internal",
+        "en": "A gatekeeper for internal services"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Rust, Tokio, Axum",
+      "sampul": {
+        "src": "/karya/rust-api-gateway-hd.webp",
+        "alt": {
+          "id": "Gambar Rust API Gateway",
+          "en": "Rust API Gateway image"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Ilustrasi cara kerja, bukan tampilan aplikasi",
+        "en": "Illustration of how it works, not an app screen"
+      }
+    },
+    {
+      "video": "",
+      "situs": "",
+      "kode": "https://github.com/Rafiewaldanv/app-trading-saham-indo",
+      "ringkas": {
+        "id": "Penyaring saham, portofolio, dan berita dalam satu aplikasi.",
+        "en": "Stock screener, portfolio and news in one app."
+      },
+      "masalah": {
+        "id": "",
+        "en": ""
+      },
+      "alur": [],
+      "bangun": [],
+      "galeri": [],
+      "batas": {
+        "id": "",
+        "en": ""
+      },
+      "fakta": [],
+      "slug": "saham-indonesia",
+      "nama": "Saham Indonesia",
+      "jenis": "sistem",
+      "tempat": "lainnya",
+      "tampil": true,
+      "kalimat": {
+        "id": "Penyaring dan pemantau saham lokal",
+        "en": "Screener and monitor for local stocks"
+      },
+      "waktu": {
+        "id": "Desember 2026",
+        "en": "December 2026"
+      },
+      "tek": "Python, FastAPI",
+      "sampul": {
+        "src": "/karya/saham-indonesia-hd.webp",
+        "alt": {
+          "id": "Gambar Saham Indonesia",
+          "en": "Saham Indonesia image"
+        },
+        "w": 2880,
+        "h": 1800
+      },
+      "catatan": {
+        "id": "Ilustrasi buatan sendiri, bukan tampilan atau harga sungguhan",
+        "en": "My own illustration, not a real screen or real prices"
+      }
+    }
+  ],
+  "jejak": {
+    "judul": {
+      "id": "Perjalanan saya membangun",
+      "en": "How I got here"
+    },
+    "daftar": [
+      {
+        "waktu": {
+          "id": "Backend, 2025",
+          "en": "Backend, 2025"
+        },
+        "judul": {
+          "id": "Mulai dari balik layar",
+          "en": "Starting behind the screen"
+        },
+        "isi": {
+          "id": "Kerja praktik membangun fitur tes online dengan Laravel: paket soal, jawaban sementara, dan hasil tes.",
+          "en": "An internship building an online test feature in Laravel: question packets, draft answers and results."
+        },
+        "gambar": {
+          "src": "/foto/kode.webp",
+          "alt": {
+            "id": "Kode program dari dekat",
+            "en": "Program code up close"
+          },
+          "w": 1600,
+          "h": 1000
+        }
+      },
+      {
+        "waktu": {
+          "id": "PWA, 2026",
+          "en": "PWA, 2026"
+        },
+        "judul": {
+          "id": "Aplikasi yang bisa dipasang di HP",
+          "en": "An app you can install"
+        },
+        "isi": {
+          "id": "Chapy Money, catatan uang yang saya pakai sendiri setiap hari.",
+          "en": "Chapy Money, the money tracker I use myself every day."
+        },
+        "gambar": {
+          "src": "/karya/chapy-money-1-hd.webp",
+          "alt": {
+            "id": "Ringkasan Chapy Money",
+            "en": "Chapy Money overview"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      },
+      {
+        "waktu": {
+          "id": "Go dan Rust, 2026",
+          "en": "Go and Rust, 2026"
+        },
+        "judul": {
+          "id": "Pindah ke bahasa yang lebih dekat ke mesin",
+          "en": "Closer to the machine"
+        },
+        "isi": {
+          "id": "EngCoach dengan Go, lalu dua alat Rust: penyamar log dan penjaga API.",
+          "en": "EngCoach in Go, then two Rust tools: a log redactor and an API gateway."
+        },
+        "gambar": {
+          "src": "/karya/engcoach-1-hd.webp",
+          "alt": {
+            "id": "Beranda EngCoach",
+            "en": "EngCoach home"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      },
+      {
+        "waktu": {
+          "id": "Keamanan, 2026",
+          "en": "Security, 2026"
+        },
+        "judul": {
+          "id": "Menjaga data orang lain",
+          "en": "Looking after other people’s data"
+        },
+        "isi": {
+          "id": "PDP-Guard menutup data pribadi sebelum sampai ke layanan AI.",
+          "en": "PDP-Guard covers personal data before it reaches an AI service."
+        },
+        "gambar": {
+          "src": "/karya/pdp-guard-1-hd.webp",
+          "alt": {
+            "id": "Ringkasan PDP-Guard",
+            "en": "PDP-Guard overview"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      },
+      {
+        "waktu": {
+          "id": "Suara dan perangkat keras, 2026",
+          "en": "Voice and hardware, 2026"
+        },
+        "judul": {
+          "id": "Keluar dari layar",
+          "en": "Beyond the screen"
+        },
+        "isi": {
+          "id": "Liaoya membaca nada bicara. Ledy Motor Scanner membaca mesin motor.",
+          "en": "Liaoya reads the tone of your voice. Ledy Motor Scanner reads an engine."
+        },
+        "gambar": {
+          "src": "/karya/liaoya-1-hd.webp",
+          "alt": {
+            "id": "Halaman latihan Liaoya",
+            "en": "Liaoya practice page"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      },
+      {
+        "waktu": {
+          "id": "Sekarang",
+          "en": "Now"
+        },
+        "judul": {
+          "id": "Membangun bisnis Herakles",
+          "en": "Building Herakles as a business"
+        },
+        "isi": {
+          "id": "Semua pelajaran tadi berkumpul di sini: desain, sistem, dan tulisan untuk membantu usaha lain punya website.",
+          "en": "Where it all comes together: design, systems and writing that help other businesses get a website."
+        },
+        "gambar": {
+          "src": "/karya/herakles-1-hd.webp",
+          "alt": {
+            "id": "Beranda Herakles",
+            "en": "Herakles home page"
+          },
+          "w": 2880,
+          "h": 1800
+        }
+      }
+    ]
+  },
+  "tentang": {
+    "judul": {
+      "id": "Bisa membangun, bisa juga menjelaskan",
+      "en": "I can build it, and explain it too"
+    },
+    "isi": [
+      {
+        "id": "Saya mahasiswa Teknik Komputer yang juga bekerja sebagai penulis. Saya sudah menulis untuk lebih dari 10 klien, termasuk 26 artikel dalam 30 hari.",
+        "en": "I am a Computer Engineering student who also works as a writer. I have written for more than 10 clients, including 26 articles in 30 days."
+      },
+      {
+        "id": "Kebiasaan itu terbawa saat membangun aplikasi. Layarnya memakai bahasa yang dimengerti orang, dan catatan teknisnya bisa dibaca orang lain.",
+        "en": "That habit carries into the apps. Screens use words people understand, and the technical notes are readable by others."
+      }
+    ],
+    "fakta": [
+      {
+        "judul": {
+          "id": "Kuliah",
+          "en": "Study"
+        },
+        "isi": {
+          "id": "Teknik Komputer, Universitas Diponegoro, sejak 2023",
+          "en": "Computer Engineering, Universitas Diponegoro, since 2023"
+        }
+      },
+      {
+        "judul": {
+          "id": "Kerja praktik",
+          "en": "Internship"
+        },
+        "isi": {
+          "id": "Backend Laravel di PT Kampus Digital Indonesia",
+          "en": "Laravel backend at PT Kampus Digital Indonesia"
+        }
+      },
+      {
+        "judul": {
+          "id": "Magang",
+          "en": "Internship"
+        },
+        "isi": {
+          "id": "SEO di SOKO Financial, nilai 3,92",
+          "en": "SEO at SOKO Financial, graded 3.92"
+        }
+      },
+      {
+        "judul": {
+          "id": "Riset",
+          "en": "Research"
+        },
+        "isi": {
+          "id": "Paper IEEE diterima, tentang alat siram semi-otomatis untuk stroberi pot",
+          "en": "IEEE paper accepted, on a semi-automatic watering tool for potted strawberries"
+        }
+      }
+    ]
+  }
+}
