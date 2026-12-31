@@ -12,5 +12,5 @@ if (!kunci || process.argv.includes('--baru')) {
   writeFileSync(berkas, `${isi.replace(/^ADMIN_KUNCI=.*\r?\n?/m, '').trimEnd()}\nADMIN_KUNCI=${kunci}\n`)
   console.log('Kunci baru dibuat. Perangkat lama ditolak setelah server dijalankan ulang.')
 }
-if (daring) console.log(`Isi ADMIN_KUNCI di Vercel dengan:\n${kunci}\n\nSetelah deploy ulang, buka sekali di perangkatmu, jangan dibagikan:\nhttps://ALAMAT-SITUSMU/admin/${kunci}`)
+if (daring) console.log(`Isi ADMIN_KUNCI di Vercel dengan:\n${kunci}\n\nBuka sekali di perangkatmu, jangan dibagikan:\nhttps://portofoliorafie.vercel.app/admin/${kunci}`)
 else console.log(`Buka sekali di perangkatmu, jangan dibagikan:\nhttp://localhost:3210/admin/${kunci}`)
