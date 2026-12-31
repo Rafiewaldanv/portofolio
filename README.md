@@ -41,6 +41,14 @@ Buka http://localhost:3210. Tautan dari `npm run pintu` cukup dibuka sekali di p
 | `npm run pintu` | Menampilkan tautan admin. Tambahkan `-- --baru` untuk mengganti kunci |
 | `npm run sandi` | Membuat atau mengganti password admin |
 
+## Admin di situs online
+
+1. Buat database Turso dan hubungkan ke proyek Vercel.
+2. Salin `TURSO_DATABASE_URL` dan `TURSO_AUTH_TOKEN` ke berkas `.env.daring`. Berkas ini tidak ikut ke repo.
+3. Jalankan `npm run pintu:daring`, lalu isi `ADMIN_KUNCI` di Vercel dengan kunci yang muncul.
+4. Jalankan `npm run sandi:daring` untuk membuat password.
+5. Deploy ulang.
+
 ## Pengaturan
 
 Diisi di `.env.local`, atau di pengaturan hosting saat daring.

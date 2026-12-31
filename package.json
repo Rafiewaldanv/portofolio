@@ -8,7 +8,9 @@
     "start": "next start -p 3210 -H 127.0.0.1",
     "periksa": "tsc --noEmit",
     "sandi": "node alat/sandi.mjs",
-    "pintu": "node alat/pintu.mjs"
+    "pintu": "node alat/pintu.mjs",
+    "pintu:daring": "node alat/pintu.mjs --daring",
+    "sandi:daring": "node --env-file=.env.daring alat/sandi.mjs"
   },
   "dependencies": {
     "@libsql/client": "^0.18.0",
