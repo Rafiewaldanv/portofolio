@@ -1,8 +1,10 @@
 import 'server-only'
 import { mkdirSync } from 'node:fs'
+import { tmpdir } from 'node:os'
 import { createClient, type Client } from '@libsql/client'
 
-const alamat = process.env.TURSO_DATABASE_URL || 'file:data/porto.db'
+// shortcut: tanpa Turso, Vercel memakai database sementara yang kosong. Isi TURSO_DATABASE_URL sebelum admin dibuka daring.
+const alamat = process.env.TURSO_DATABASE_URL || (process.env.VERCEL ? `file:${tmpdir()}/porto.db` : 'file:data/porto.db')
 const dbLokal = alamat.startsWith('file:')
 
 const tabel = [
